@@ -1,0 +1,1 @@
+> Esta wiki se ha creado con la finalidad de documentar ejemplos prácticos y aplicados de patrones de diseños de programación orientado a objetos, usados por diferentes desarrolladores reconocidos como anonimos, espero que sea de ayuda a alguien mas y pueda ir generando un buena fuente de patrones que sean explicados con claridad para el bien de la comunidad.
