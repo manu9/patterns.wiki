@@ -28,6 +28,25 @@ La mejor forma de crear un singleton son las siguientes, siendo la mejor la Enum
 
 ```java
 public class MySingleton {
+    private static MySingleton INSTANCIA = null;
+
+    private MySingleton(){}
+
+    public static MySingleton getInstancia(){
+        if(INSTANCIA == null){
+            syncronized (MySingleton.class){
+                if(INSTANCIA == null){
+                    INSTANCIA = new MySingleton;
+                }
+            }
+        }
+        return INSTANCIA;
+    }
+}
+```
+
+```java
+public class MySingleton {
     private MySingleton() {}
 
     private static class SingletonUisngInner {
