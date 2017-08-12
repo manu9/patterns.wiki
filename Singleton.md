@@ -12,3 +12,4 @@ Este patrón tiene dos reglas:
   puedan crear instancias.
 - Crear una instancia de la clase y devolverla mediante un método estático.
 ```
+## Donde es Aconsejable este Patron
