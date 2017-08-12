@@ -12,6 +12,9 @@ Este patrón tiene dos reglas:
   puedan crear instancias.
 - Crear una instancia de la clase y devolverla mediante un método estático.
 ```
+## Representacion Standar UML
+![Singleton UML](http://java.boot.by/ocpjp7-upgrade/images/020101.gif)
+
 ## Donde es Aconsejable este Patrón
 
 * Clases que se encarguen de escribir información del sistema, clases de LOG
