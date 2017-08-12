@@ -44,8 +44,15 @@ con enum:
 public enum  EnumSingleton{
     INSTANCE;
 
-    public void saludar(){
-       System.out.println("Hola!");    
+    public String saludar(){
+        return "Hola!";    
     }
+}
+
+// Ejemplo de implementación
+// luego obtenemos la instancia, que será única y siempre la misma
+public static void main(String[] args) {
+    EnumSingleton enumSingleton = EnumSingleton.INSTANCE;
+    System.out.println(enumSingleton.saludar());
 }
 ```
