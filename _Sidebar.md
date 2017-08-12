@@ -1,10 +1,7 @@
 **Patrones Creacionales**
 * [[Singleton]]
-- [ejemplo 1]
-- [[ejemplo 2]]
-* [[Chart Libraries]]
-    - [[Dygraph]]
-    - [[EasyPieChart]]
+   - [[ejemplo 1]]
+   - [[ejemplo 2]]
 ---
 
 **Running Netdata**
