@@ -58,5 +58,3 @@ public static void main(String[] args) {
 
 // Output: Hola!
 ```
-
-pendiente: crear ejemplos
