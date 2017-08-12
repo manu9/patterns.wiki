@@ -56,6 +56,16 @@ public class MySingleton {
     public static MySingleton getInstance() {
         return SingletonUisngInner.mySingleton;
     }
+
+    public static String saludar(){
+        return "hola";
+    }
+}
+
+// Ejemplo de implementación
+// Esto me gusta porque podemos llamar a los metodos inmediatamente.
+public static void main(String[] args) {
+    System.out.println(MySingleton.getInstance().saludar());
 }
 ```
 con enum:
