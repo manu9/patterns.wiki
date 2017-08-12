@@ -1,1 +1,1 @@
-Welcome to the patterns wiki!
+> Bienvenidos!, espero que esta wiki pueda ser de ayuda para todos aquellos que les cuesta un mundo poder comprender, y sobre todo aplicar los patrones de diseños de la programación orientada a objetos, este es un conjunto de estos patrones de diseño sacados de diversas fuentes tanto de libros, web o blog de reconocidos programadores como de personas anónimas. la idea es mantener un buen conjunto de ejemplos prácticos y de contextos en donde estos patrones podrían ser aplicados.
