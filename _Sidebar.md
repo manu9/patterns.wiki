@@ -1,11 +1,5 @@
 **General**
 * [[Home]]
-* [[Why netdata?]]
-* **[[Installation]]**
-* [[Command Line Options]]
-* [[Configuration]]
-* [[Log Files]]
-* [[Tracing Options]]
 
 ---
 
