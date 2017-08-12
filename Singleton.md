@@ -12,4 +12,17 @@ Este patrón tiene dos reglas:
   puedan crear instancias.
 - Crear una instancia de la clase y devolverla mediante un método estático.
 ```
-## Donde es Aconsejable este Patron
+## Donde es Aconsejable este Patrón
+
+* Clases que se encarguen de escribir información del sistema, clases de LOG
+* Clases de almacenamiento de Cache
+* Clases de load-balancing (balanceador o equilibrador de carga)
+* Clases de configuraciones o que se encarguen del acceso a configuraciones.
+* Clases de conexión a base de datos
+
+Revisando algunos articulos interesantes como estos:
+- Singleton-pattern-a-deep-dive (https://dzone.com/articles/singleton-pattern-a-deep-dive)
+- When is a Singleton not a Singleton? (http://www.oracle.com/technetwork/articles/java/singleton-1577166.html)
+
+La mejor forma de crear un singleton son las siguientes, siendo la mejor la Enum.
+
