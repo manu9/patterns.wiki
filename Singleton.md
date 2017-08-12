@@ -34,7 +34,7 @@ public class MySingleton {
 
     public static MySingleton getInstancia(){
         if(INSTANCIA == null){
-            syncronized (MySingleton.class){
+            synchronized (MySingleton.class){
                 if(INSTANCIA == null){
                     INSTANCIA = new MySingleton;
                 }
