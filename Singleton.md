@@ -44,8 +44,8 @@ con enum:
 public enum  EnumSingleton{
     INSTANCE;
 
-    public void distributePresents(){
-       system.out.printline("Hola!");    
+    public void saludar(){
+       System.out.println("Hola!");    
     }
 }
 ```
