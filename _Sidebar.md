@@ -1,5 +1,7 @@
 **Patrones Creacionales**
 * [[Singleton]]
+- [ejemplo 1]
+- [[ejemplo 2]]
 
 ---
 
