@@ -8,6 +8,7 @@ Dicho de otra manera, esta patrón busca garantizar que una clase sólo cree un 
 
 Este patrón tiene dos reglas:
 ```sh
-- El constructor debe ser privado para que no se pueda llamar y por lo tanto, no se puedan crear instancias.
+- El constructor debe ser privado para que no se pueda llamar y por lo tanto, no se 
+  puedan crear instancias.
 - Crear una instancia de la clase y devolverla mediante un método estático.
 ```
