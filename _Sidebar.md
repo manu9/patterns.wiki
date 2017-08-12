@@ -1,5 +1,5 @@
 **General**
-* [[Home]]
+* [[Patrones de Diseño]]
 
 ---
 
