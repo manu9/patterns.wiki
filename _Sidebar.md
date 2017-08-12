@@ -1,5 +1,5 @@
-**General**
-* [[Patrones de Diseño]]
+**Patrones Creacionales**
+* [[Singleton]]
 
 ---
 
