@@ -55,4 +55,6 @@ public static void main(String[] args) {
     EnumSingleton enumSingleton = EnumSingleton.INSTANCE;
     System.out.println(enumSingleton.saludar());
 }
+
+// Output: Hola!
 ```
