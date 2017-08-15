@@ -1,2 +1,0 @@
-### Enunciado ejemplo Configuración
-aaa
