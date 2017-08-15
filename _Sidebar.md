@@ -1,6 +1,6 @@
 **Patrones Creacionales**
 * [[Singleton]]
-   - [[ejemplo 1]]
+   - [[Logger]]
    - [[ejemplo 2]]
 ---
 
