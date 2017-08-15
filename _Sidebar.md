@@ -1,7 +1,7 @@
 **Patrones Creacionales**
 * [[Singleton]]
    - [[Logger]]
-   - [[ejemplo 2]]
+   - [[Configuración]]
 ---
 
 **Running Netdata**
