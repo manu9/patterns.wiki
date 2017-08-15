@@ -1,9 +1,10 @@
 **Patrones Creacionales**
 * [[Singleton]]
    - [[Logger]]
-   - [[Configuración]]
 ---
-
+* [[Dao]]
+   - [[Dao Generic]]
+---
 **Running Netdata**
 * [[Performance]]
 * [[Memory Requirements]]
