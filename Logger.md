@@ -36,7 +36,7 @@ public class App {
 	
 	public static void main(String[] args) {
 		Logger log_1 = Logger.INSTANCE;
-		log_1.log("Inicio Aplicac1ión...");
+		log_1.log("Inicio Aplicación...");
 		// output: Tue Aug 15 00:19:19 CLST 2017 [INFO] Inicio Aplicación...
 		
 		log_1.setLevelLog("debug");
