@@ -8,7 +8,9 @@ El micro-servicio debería ser auto-suficiente y autónomo. Representa una compl
 
 Todos los micro-servicios tienen preocupaciones transversales no funcionales, como revisión de estado (health check), control de excepciones/errores, logging, y métricas de rendimiento. Estas preocupaciones son externas a la responsabilidad del micro-servicio, y debieran ser proporcionadas por la arquitectura de la aplicación y reutilizadas de servicio en servicio.
 
-**2. **
+**2. Los Microservicios tienen una interfaz estándar sin importar la tecnología que los implementa (Agnostic Technology)**
 
-dslksdl
+Muchos servicios web usan RESTful, pero otras interfaces estándar trabajan mientras sean tecnología agnóstica, es decir, no le importan si el servicio web esta escrito en Java, Net, Python o cualquier otro. Los servicios SOAP son tecnología agnóstica y satisfacen este requerimiento.
+
+Las interfaces de tecnología agnóstica son necesarias para conservar la independencia de la pila tecnológica. Esta permite una facil migración a otras tecnologias o versiones, y esto significa menos bloqueo para tu pila tecnologica. Las implementaciones que estan en JAVA EJB o servicios RMI no cuentan como interfaces de microservicios ya que son especificas de JAVA. La arquitectura de microservicios debe liberar la pila tecnologica para poder implementar servicios en cualquier lenguaje.
 
