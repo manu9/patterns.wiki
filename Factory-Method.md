@@ -66,3 +66,45 @@ public class Motocicleta implements Transporte{
 
 }
 ```
+```java
+public class Fabrica {
+
+	public static Transporte constuir(String tipo) {
+		switch (tipo) {
+		case "Motocicleta":
+			return new Motocicleta();
+		case "Automovil":
+			return new Automovil();
+		default:
+			System.out.println("No se encuentra el objeto en la fabrica.");
+			return null;
+		}
+	}
+}
+```
+```java
+public class Example_1 {
+
+	public static void main(String[] args) {
+		Transporte t1 = Fabrica.constuir("Motocicleta");
+		t1.encender();
+		t1.detener();
+		System.out.println(t1.tipo());
+		
+		Transporte t2 = Fabrica.constuir("Automovil");
+		t2.encender();
+		t2.detener();
+		System.out.println(t2.tipo());
+	}
+
+}
+```
+```java
+// Output
+// Encendiendo el Motocicleta...
+// Encendiendo el Motocicleta...
+// Motocicleta
+// Encendiendo el Automovil...
+// Deteniendo el Automovil...
+// Automovil
+```
