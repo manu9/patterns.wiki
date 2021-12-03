@@ -1,6 +1,7 @@
 **Patrones Creacionales**
 * [[Singleton]]
    - [[Logger]]
+* [[Factory Method]]
 ---
 * [[Dao]]
    - [[Dao Generic]]
